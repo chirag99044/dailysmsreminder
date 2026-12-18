@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome speech bubble silhouette with clock badge cutout -->
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M36,34 L59.4,34 C58.8,35.3 58.5,36.8 58.5,38.3 C58.5,44.7 63.7,49.8 70,49.8 C72.2,49.8 74.3,49.1 76,48 L76,60 C76,64.42 72.42,68 68,68 L44,68 L32.5,75.2 C31.1,76.1 29.4,74.9 29.8,73.3 L32.2,67.4 C29.6,66.1 28,63.2 28,60 L28,42 C28,37.58 31.58,34 36,34 Z M58.5,45.5 L36.5,52.5 L45,55.5 L54.5,48.5 L47.5,56.8 L52.5,61.8 Z" />
+
+    <!-- Clock badge -->
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M70,37m-8.8,0a8.8,8.8 0,1 1,17.6 0a8.8,8.8 0,1 1,-17.6 0 M70,31.8 C69.42,31.8 68.95,32.27 68.95,32.85 L68.95,37.05 C68.95,37.42 69.14,37.76 69.46,37.95 L72.96,40.15 C73.45,40.46 74.1,40.31 74.41,39.82 C74.72,39.33 74.57,38.68 74.08,38.37 L71.05,36.47 L71.05,32.85 C71.05,32.27 70.58,31.8 70,31.8 Z" />
+</vector>

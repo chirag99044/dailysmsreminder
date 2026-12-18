@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft drop shadow under speech bubble -->
+    <path
+        android:fillColor="#26042F2E"
+        android:pathData="M36,36.5 L68,36.5 C72.42,36.5 76,40.08 76,44.5 L76,62.5 C76,66.92 72.42,70.5 68,70.5 L44,70.5 L32.5,77.7 C31.1,78.6 29.4,77.4 29.8,75.8 L32.2,69.9 C29.6,68.6 28,65.7 28,62.5 L28,44.5 C28,40.08 31.58,36.5 36,36.5 Z" />
+
+    <!-- Crisp white SMS speech bubble -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,34 L68,34 C72.42,34 76,37.58 76,42 L76,60 C76,64.42 72.42,68 68,68 L44,68 L32.5,75.2 C31.1,76.1 29.4,74.9 29.8,73.3 L32.2,67.4 C29.6,66.1 28,63.2 28,60 L28,42 C28,37.58 31.58,34 36,34 Z" />
+
+    <!-- Paper plane send icon inside the bubble -->
+    <path
+        android:pathData="M58.5,45.5 L36.5,52.5 L45,55.5 L54.5,48.5 L47.5,56.8 L52.5,61.8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="58.5"
+                android:endY="61.8"
+                android:startX="36.5"
+                android:startY="45.5"
+                android:type="linear">
+                <item
+                    android:color="#FF0F766E"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF14B8A6"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Paper plane fold shadow for 3D depth -->
+    <path
+        android:fillColor="#FF094E48"
+        android:pathData="M45,55.5 L47.5,56.8 L46,61 Z" />
+
+    <!-- Subtle message indicator bars beneath plane tip -->
+    <path
+        android:fillColor="#FFCCFBF1"
+        android:pathData="M37,43.5 L46,43.5 C46.83,43.5 47.5,44.17 47.5,45 C47.5,45.83 46.83,46.5 46,46.5 L37,46.5 C36.17,46.5 35.5,45.83 35.5,45 C35.5,44.17 36.17,43.5 37,43.5 Z" />
+
+    <!-- Cutout border ring around top-right clock badge -->
+    <path
+        android:fillColor="#FF0D6B63"
+        android:pathData="M70,37m-10.8,0a10.8,10.8 0,1 1,21.6 0a10.8,10.8 0,1 1,-21.6 0" />
+
+    <!-- Golden-amber daily schedule clock badge -->
+    <path
+        android:pathData="M70,37m-8.8,0a8.8,8.8 0,1 1,17.6 0a8.8,8.8 0,1 1,-17.6 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="78.8"
+                android:endY="45.8"
+                android:startX="61.2"
+                android:startY="28.2"
+                android:type="linear">
+                <item
+                    android:color="#FFFBBF24"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFD97706"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Clock hands inside the amber badge -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,32.5 L70,37 L73.5,39.2"
+        android:strokeWidth="2.1"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

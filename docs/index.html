@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy - Daily SMS Reminder</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #475569;
+            --border: #e2e8f0;
+            --accent: #0f766e;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0f172a;
+                --card: #1e293b;
+                --text: #f1f5f9;
+                --muted: #94a3b8;
+                --border: #334155;
+                --accent: #2dd4bf;
+            }
+        }
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+        }
+        main {
+            max-width: 820px;
+            margin: 0 auto;
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 32px 28px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        h1 {
+            margin-top: 0;
+            font-size: 1.9rem;
+            color: var(--accent);
+        }
+        h2 {
+            margin-top: 28px;
+            font-size: 1.25rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+        }
+        p, li {
+            color: var(--text);
+        }
+        .meta {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 24px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        code {
+            background: rgba(148, 163, 184, 0.16);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        a {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+        <strong>Application:</strong> Daily SMS Reminder (<code>com.postify.dailysmsreminder</code>)<br />
+        <strong>Developer:</strong> Chirag Vora<br />
+        <strong>Effective Date:</strong> December 18, 2026
+    </p>
+
+    <p>
+        Chirag Vora built the <strong>Daily SMS Reminder</strong>
+        application as an offline utility app to help you schedule and send daily SMS reminders to your chosen contacts.
+        This Privacy Policy explains what information the app accesses, how it is used, and how it is stored.
+    </p>
+
+    <h2>1. Information We Collect and How It Is Used</h2>
+    <p>
+        <strong>Daily SMS Reminder</strong> operates completely offline and does <strong>not</strong> require account
+        registration or internet access. All information you enter or select remains on your device and is used
+        strictly to provide the app's core reminder functionality:
+    </p>
+    <ul>
+        <li>
+            <strong>Recipient Contact Details &amp; Phone Numbers:</strong> When you manually enter a recipient or
+            use the system contact picker, the app saves the contact's display name and phone number locally so it can
+            send your scheduled SMS reminders.
+        </li>
+        <li>
+            <strong>Reminder Messages &amp; Schedules:</strong> Your custom or default message text, reminder times,
+            and schedule enable/disable preferences are stored locally on your device.
+        </li>
+        <li>
+            <strong>SMS Delivery Logs:</strong> The app keeps a local history (up to the 200 most recent entries)
+            showing the recipient name/number, message preview, timestamp, and delivery status so you can review
+            whether scheduled messages succeeded or failed.
+        </li>
+    </ul>
+
+    <h2>2. App Permissions</h2>
+    <p>The app requests only the Android permissions required for its scheduled SMS reminder features:</p>
+    <ul>
+        <li>
+            <strong>Send SMS (<code>android.permission.SEND_SMS</code>):</strong> Used solely to send the SMS messages
+            you schedule or manually trigger via your device's mobile carrier using Android's <code>SmsManager</code>.
+            Standard carrier SMS rates may apply. The app does <strong>not</strong> read, monitor, or collect your
+            incoming SMS messages.
+        </li>
+        <li>
+            <strong>Contacts (<code>android.permission.READ_CONTACTS</code>):</strong> Used only when you choose to
+            pick a recipient from your device contacts via Android's contact picker to populate that contact's name
+            and phone number into your schedule. The app does not scan, upload, or copy your entire address book.
+        </li>
+        <li>
+            <strong>Exact Alarms (<code>android.permission.SCHEDULE_EXACT_ALARM</code>):</strong> Used to trigger your
+            daily SMS reminders at the exact times you configure.
+        </li>
+        <li>
+            <strong>Run at Startup (<code>android.permission.RECEIVE_BOOT_COMPLETED</code>):</strong> Used to
+            automatically reschedule your active daily SMS reminders after your device restarts.
+        </li>
+    </ul>
+
+    <h2>3. Data Storage, Retention, and Deletion</h2>
+    <p>
+        We do not operate any external servers or cloud databases. All schedules, contact entries, and SMS logs are
+        stored locally on your device using Android <code>SharedPreferences</code>.
+    </p>
+    <ul>
+        <li>
+            <strong>User Control &amp; Deletion:</strong> You can edit or delete any scheduled contact, clear your
+            local SMS delivery logs inside the app at any time, or uninstall the app to permanently remove all locally
+            stored app data from your device.
+        </li>
+        <li>
+            <strong>Device Backups:</strong> Depending on your Android device settings, Android's built-in Auto Backup
+            feature may back up local app preferences to your personal Google account. We have no access to those
+            backups.
+        </li>
+    </ul>
+
+    <h2>4. Data Sharing and Third-Party Services</h2>
+    <p>
+        <strong>Daily SMS Reminder</strong> does <strong>not</strong> collect, transmit, sell, rent, or share your
+        personal data with us or any third parties. The app contains:
+    </p>
+    <ul>
+        <li>No advertisements or ad networks</li>
+        <li>No third-party analytics or tracking SDKs</li>
+        <li>No internet permission (<code>android.permission.INTERNET</code> is not used)</li>
+    </ul>
+    <p>
+        When an SMS is sent, the message content and recipient phone number are transmitted exclusively through your
+        mobile network carrier to deliver the text message to your chosen recipient.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+        Daily SMS Reminder is not directed to children under the age of 13, and we do not knowingly collect any
+        personal information from children.
+    </p>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated
+        effective date.
+    </p>
+
+    <h2>7. Contact Us</h2>
+    <p>
+        If you have any questions or concerns about this Privacy Policy or the app's privacy practices, please contact us:
+    </p>
+    <p>
+        <strong>Developer:</strong> Chirag Vora<br />
+        <strong>Email:</strong> <a href="mailto:crvora09@gmail.com">crvora09@gmail.com</a>
+    </p>
+</main>
+</body>
+</html>
