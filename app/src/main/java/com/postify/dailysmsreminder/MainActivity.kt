@@ -20,6 +20,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -35,6 +36,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
@@ -637,25 +639,38 @@ class MainActivity : ComponentActivity() {
                             if (config.isScheduleEnabled) {
                                 OutlinedButton(
                                     onClick = onStopSchedule,
-                                    modifier = Modifier.weight(1f),
+                                    modifier = Modifier.weight(1.15f),
+                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                                     colors = ButtonDefaults.outlinedButtonColors(
                                         contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
                                     ),
                                 ) {
-                                    Text("Stop Schedule")
+                                    Text(
+                                        text = "Stop Schedule",
+                                        maxLines = 1,
+                                        softWrap = false,
+                                        overflow = TextOverflow.Ellipsis,
+                                    )
                                 }
                             } else {
                                 Button(
                                     onClick = onStartSchedule,
-                                    modifier = Modifier.weight(1f),
+                                    modifier = Modifier.weight(1.15f),
+                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                                 ) {
-                                    Text("Start Daily SMS")
+                                    Text(
+                                        text = "Start Daily SMS",
+                                        maxLines = 1,
+                                        softWrap = false,
+                                        overflow = TextOverflow.Ellipsis,
+                                    )
                                 }
                             }
 
                             FilledTonalButton(
                                 onClick = onSendNow,
                                 modifier = Modifier.weight(1f),
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.ic_send),
@@ -663,7 +678,12 @@ class MainActivity : ComponentActivity() {
                                     modifier = Modifier.size(18.dp),
                                 )
                                 Spacer(modifier = Modifier.width(6.dp))
-                                Text("Send Now")
+                                Text(
+                                    text = "Send Now",
+                                    maxLines = 1,
+                                    softWrap = false,
+                                    overflow = TextOverflow.Ellipsis,
+                                )
                             }
                         }
                     }
@@ -1146,30 +1166,60 @@ class MainActivity : ComponentActivity() {
             item {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Row(
+                        modifier = Modifier
+                            .weight(1f)
+                            .horizontalScroll(rememberScrollState()),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    ) {
                         FilterChip(
                             selected = selectedFilter == LogFilter.ALL,
                             onClick = { onFilterChange(LogFilter.ALL) },
-                            label = { Text("All ($totalCount)") },
+                            label = {
+                                Text(
+                                    text = "All ($totalCount)",
+                                    maxLines = 1,
+                                    softWrap = false,
+                                )
+                            },
                         )
                         FilterChip(
                             selected = selectedFilter == LogFilter.SUCCESS,
                             onClick = { onFilterChange(LogFilter.SUCCESS) },
-                            label = { Text("Success ($successCount)") },
+                            label = {
+                                Text(
+                                    text = "Success ($successCount)",
+                                    maxLines = 1,
+                                    softWrap = false,
+                                )
+                            },
                         )
                         FilterChip(
                             selected = selectedFilter == LogFilter.FAILED,
                             onClick = { onFilterChange(LogFilter.FAILED) },
-                            label = { Text("Failed ($failedCount)") },
+                            label = {
+                                Text(
+                                    text = "Failed ($failedCount)",
+                                    maxLines = 1,
+                                    softWrap = false,
+                                )
+                            },
                         )
                     }
 
                     if (logs.isNotEmpty()) {
-                        TextButton(onClick = onClearLogs) {
-                            Text("Clear")
+                        Spacer(modifier = Modifier.width(8.dp))
+                        TextButton(
+                            onClick = onClearLogs,
+                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
+                        ) {
+                            Text(
+                                text = "Clear",
+                                maxLines = 1,
+                                softWrap = false,
+                            )
                         }
                     }
                 }
